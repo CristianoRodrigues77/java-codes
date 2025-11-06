@@ -1,0 +1,6 @@
+dao\VeiculoDAO.class
+menus\MenuPrincipal.class
+bo\VeiculoBO.class
+PacotePrincipal\ClassePrincipal.class
+models\Veiculo.class
+util\Conexao.class
